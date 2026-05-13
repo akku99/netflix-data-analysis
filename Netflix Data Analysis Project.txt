@@ -1,0 +1,125 @@
+# Netflix Data Analysis Project
+
+## Project Overview
+
+This project analyzes Netflix movies and TV shows dataset using Python.
+
+The analysis focuses on:
+- Most popular genres
+- Netflix content growth over years
+- Country-wise production
+- Ratings distribution
+- Movies vs TV Shows comparison
+
+---
+
+## Dataset
+
+Source:
+Netflix Dataset from Kaggle
+
+Dataset includes:
+- Movies
+- TV Shows
+- Genres
+- Countries
+- Ratings
+- Release years
+
+---
+
+## Tech Stack
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Jupyter Notebook
+
+---
+
+## Project Structure
+
+```text
+netflix-data-analysis/
+│
+├── data/
+├── notebooks/
+├── visuals/
+├── src/
+├── README.md
+├── requirements.txt
+└── .gitignore
+```
+
+---
+
+## Key Questions Solved
+
+### 1. Most Common Genres
+Identified the most popular genres available on Netflix.
+
+### 2. Content Trends by Year
+Analyzed how Netflix content has grown over time.
+
+### 3. Country-wise Production
+Found which countries produce the highest amount of Netflix content.
+
+### 4. Ratings Analysis
+Analyzed audience ratings categories.
+
+### 5. Duration Analysis
+Studied movie duration distribution.
+
+---
+
+## Sample Visualizations
+
+### Top Genres
+- Drama
+- International Movies
+- Comedy
+
+### Top Producing Countries
+- United States
+- India
+- United Kingdom
+
+---
+
+## Installation
+
+Clone repository:
+
+```bash
+git clone https://github.com/yourusername/netflix-data-analysis.git
+```
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Run notebook:
+
+```bash
+jupyter notebook
+```
+
+---
+
+## Future Improvements
+
+- Interactive dashboard
+- Streamlit deployment
+- Recommendation system
+- SQL integration
+- Machine learning models
+
+---
+
+## Author
+
+Your Name
